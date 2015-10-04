@@ -19,10 +19,15 @@ A Scanner is not safe for multithread use without external synchronization.
 * Timmer
 * Array
 *Objects
+
 # Scanner Calss
+
 Public Final class scanner
+
 extend object
+
 implements iterator<string>
+
 # Method of scener class
 * next Byte()
 * next()
